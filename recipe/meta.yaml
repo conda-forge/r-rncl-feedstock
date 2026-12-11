@@ -3,7 +3,7 @@
 
 package:
   name: r-rncl
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8c80ee535786a0bb4b87e27a89dc77b7ef5a4ac1427b5d48e6e8f4652e16db85
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
